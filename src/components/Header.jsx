@@ -122,7 +122,7 @@ const Header = () => {
                     <Link href="/about">আমাদের সম্পর্কে</Link>
                   </li>
                   <li>
-                    <Link href="/events">ইভেন্টস</Link>
+                    <Link href="/event">ইভেন্টস</Link>
                   </li>{" "}
                   <li>
                     <Link href="/volunteer">ভলেন্টিয়ার</Link>
